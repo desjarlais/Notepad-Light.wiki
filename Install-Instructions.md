@@ -1,15 +1,8 @@
 ### Windows - Instructions for downloading:
 
 1. Download the file "Notepad.Light-v1.0.0.x.zip" to your local hard drive
-2. Right-click on the .zip file once it has finished downloading and click on Properties
-3. In the General tab, click on the "Unblock" check box
-4. Click Ok
-5. Create a new folder called "Notepad Light"
-6. Open the .zip file and extract the contents into the folder created from step 5
-7. Double-click on the .exe
-   7a. It is possible you get a warning about running executables
-   7b. if you do click More Info and click Run Anyway 
-   7c. (keep in mind, you are saying you trust this .exe)
+2. Extract the zip file contents to a local folder on your computer
+3. Run the file "setup.exe"
 
 Note: If you see the following error, you will want to download the runtime for .NET 6:
 
@@ -19,7 +12,7 @@ https://dotnet.microsoft.com/download/dotnet/6.0
 
 ### MacOS/Linux Instructions
 
-1. Download the file "Notepad.Light-v1.0.0.5.zip" and extract the contents to a folder on your hard drive
+1. Download the file "Notepad.Light-v1.0.0.6.zip" and extract the contents to a folder on your hard drive
 2. Download and install the .NET 6 runtime for your particular OS from here https://dotnet.microsoft.com/download/dotnet/6.0
 
 ![](https://github.com/desjarlais/desjarlais.github.io/blob/master/img/runtimeinstall.jpg)
