@@ -10,6 +10,18 @@ https://dotnet.microsoft.com/download/dotnet/6.0
 
 ![](https://github.com/desjarlais/desjarlais.github.io/blob/master/img/net6runtime.jpg)
 
+### ClickOnce / AutoUpdate download
+
+[Click Here](https://desjarlais.github.io/PublishedApps/NotepadLight/Publish.html) for ClickOnce AutoUpdate Version
+
+* To install ClickOnce AutoUpdate, click on the Install link and then click the Install button
+* This will download a file called "setup.exe" and you will likely get prompted, correctly about this potentially being a dangerous download
+* Depending on your browser, you will need to decide whether to keep / download the file
+* Once the file is downloaded, you can run "setup.exe" and it will install the .Net Runtime if it does not exist
+* Then it will install the application
+* With this version, once updates are made to the application, the app should notice the changes and prompt you to download and install the new changes.
+
+
 ### MacOS/Linux Instructions
 
 1. Download the file "Notepad.Light-v1.0.0.6.zip" and extract the contents to a folder on your hard drive
