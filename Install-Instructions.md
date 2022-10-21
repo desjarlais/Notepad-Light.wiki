@@ -16,7 +16,7 @@ https://dotnet.microsoft.com/download/dotnet/6.0
 ### Portable
 If you would like to use a fully portable version of the application, download the file "Notepad Light.exe".  This has everything needed for the application as well as all of the .net runtime included in the .exe.  
 
-### ClickOnce / AutoUpdate download
+### ClickOnce / Automatic Updates
 If you would like to have a setup/install type experience, you can use the following instructions to get the installer which should allow updates to be pushed automatically to the application.
 
 [Click Here](https://desjarlais.github.io/PublishedApps/NotepadLight/Publish.html) for ClickOnce AutoUpdate Version
